@@ -23,7 +23,7 @@ Then open:
 
 | Service | URL |
 |---|---|
-| Web app | http://localhost:3000 |
+| Web app | https://supreme-space-dollop-qgv44r99rv3xv47-3000.app.github.dev/ |
 | API docs (Swagger) | http://localhost:8000/docs |
 | Neo4j browser | http://localhost:7474 (user `neo4j`, password `cip-neo4j-pass`) |
 
