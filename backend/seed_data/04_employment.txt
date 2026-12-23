@@ -1,0 +1,27 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement is entered into as of January 6, 2025 between Acme Analytics Inc. ("Employer") and Jordan Rivera ("Employee").
+
+1. Position and Duties
+Employee shall serve as Senior Data Scientist and shall perform the duties customarily associated with that position.
+
+2. Compensation
+Employer shall pay Employee a base salary of $165,000 per year, payable in accordance with Employer's standard payroll schedule. Employee is eligible for an annual bonus of up to 15%.
+
+3. Term
+Employment shall commence on the Effective Date and continue until terminated by either party.
+
+4. Termination
+Either party may terminate this employment at any time with thirty (30) days written notice. Employer may terminate immediately for cause.
+
+5. Confidentiality
+Employee shall not disclose any Confidential Information of Employer during or after employment. This obligation is perpetual.
+
+6. Intellectual Property
+Employee hereby assigns to Employer all intellectual property, inventions and work product created during employment, including all intellectual property conceived prior to employment that relates to Employer's business.
+
+7. Non-Compete
+For a period of twenty-four (24) months after termination, Employee shall not engage in any business that competes with Employer anywhere in North America.
+
+8. Governing Law
+This Agreement shall be governed by the laws of the State of Texas.

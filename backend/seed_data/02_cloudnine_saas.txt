@@ -1,0 +1,33 @@
+SOFTWARE AS A SERVICE SUBSCRIPTION AGREEMENT
+
+This Subscription Agreement is made effective March 1, 2025 between CloudNine Software Ltd., a company registered in England ("Vendor"), and Acme Analytics Inc. ("Subscriber").
+
+1. Subscription
+Vendor grants Subscriber a non-exclusive, non-transferable right to access and use the CloudNine platform during the Subscription Term. The services are provided to the Subscriber's authorised users.
+
+2. Service Levels
+Vendor will use commercially reasonable efforts to make the platform available 99.5% of the time each month. Service credits of 5% of monthly fees apply for each 1% below the uptime commitment.
+
+3. Fees
+Subscriber shall pay annual subscription fees of $120,000 in advance. Invoices are payable within thirty (30) days. Fees increase by up to 10% on each renewal.
+
+4. Term and Renewal
+The initial term is one (1) year. The subscription shall automatically renew for successive one-year periods unless either party gives notice at least thirty (30) days before renewal.
+
+5. Termination
+Vendor may terminate this Agreement at any time without notice if Vendor reasonably believes Subscriber has breached the acceptable use policy. Subscriber may terminate for material breach not cured within thirty (30) days.
+
+6. Confidentiality
+Each party agrees to protect the other's Confidential Information using reasonable care for five (5) years after disclosure. Vendor may process personal data submitted to the platform as described in Vendor's privacy policy, as updated from time to time.
+
+7. Warranty Disclaimer
+THE PLATFORM IS PROVIDED "AS IS" AND VENDOR DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
+
+8. Limitation of Liability
+Vendor's liability shall be limited to the fees paid in the three (3) months preceding the claim. Subscriber's liability shall not be limited.
+
+9. Indemnification
+Subscriber shall indemnify Vendor against any and all claims arising from Subscriber's data or use of the platform.
+
+10. Governing Law
+This Agreement is governed by the laws of England and Wales. The courts of London have exclusive jurisdiction.

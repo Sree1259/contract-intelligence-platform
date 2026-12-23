@@ -1,0 +1,45 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into as of January 15, 2025 (the "Effective Date") by and between Acme Analytics Inc., a Delaware corporation ("Customer"), and Brightwave Consulting LLC, a New York limited liability company ("Provider").
+
+1. Services
+Provider shall provide the data engineering and analytics services described in each statement of work ("SOW") executed by the parties. Provider shall perform the Services in a professional and workmanlike manner.
+
+2. Term
+This Agreement shall commence on the Effective Date and continue for an initial term of two (2) years unless terminated earlier in accordance with this Agreement.
+
+3. Renewal
+This Agreement shall automatically renew for successive one (1) year terms unless either party provides written notice of non-renewal at least ninety (90) days before the end of the then-current term.
+
+4. Fees and Payment
+Customer shall pay all undisputed invoices within sixty (60) days of receipt (net 60). Late payments shall accrue interest at 2% per month. Total fees under the initial SOW are $480,000.
+
+5. Confidentiality
+Each party shall hold the other party's Confidential Information in strict confidence and shall not disclose such Confidential Information to any third party. These obligations survive in perpetuity.
+
+6. Intellectual Property
+Provider hereby assigns to Customer all intellectual property rights in the deliverables, including any pre-existing materials incorporated therein, effective upon creation.
+
+7. Data Protection
+Provider shall process personal data only on Customer's documented instructions and in accordance with GDPR. Provider shall notify Customer of any data breach within seventy-two (72) hours.
+
+8. Warranties
+Provider warrants that the Services will materially conform to the applicable SOW. EXCEPT AS EXPRESSLY STATED, ALL OTHER WARRANTIES ARE DISCLAIMED.
+
+9. Indemnification
+Provider shall indemnify, defend and hold harmless Customer from any and all claims, losses and damages arising out of or relating to the Services.
+
+10. Limitation of Liability
+In no event shall either party's aggregate liability exceed the fees paid in the twelve (12) months preceding the claim. Neither party shall be liable for indirect or consequential damages.
+
+11. Termination
+Either party may terminate this Agreement for material breach not cured within thirty (30) days of written notice. Customer may terminate for convenience upon fifteen (15) days written notice.
+
+12. Force Majeure
+Neither party shall be liable for delays caused by events beyond its reasonable control, including acts of God, pandemics and government action.
+
+13. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict of laws principles.
+
+14. Dispute Resolution
+Any dispute shall be resolved by binding arbitration in Wilmington, Delaware under the AAA Commercial Rules.
